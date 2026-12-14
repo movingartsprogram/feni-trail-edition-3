@@ -3,7 +3,7 @@
 The page sent to people who showed interest in the third Feni Trail:
 check in Saturday 6 February 2027, 12 noon; check out Sunday 7 February, 12 noon.
 Dudhsagar Plantation. An exclusive personal experience trip, for a selected few. Elvis Lobo live.
-Served by GitHub Pages from `main`. This repo is public, so never put private guest details in it.
+Served by GitHub Pages from `main`: https://movingartsprogram.github.io/feni-trail-edition-3/ This repo is public, so never put private guest details in it.
 
 ## Ground rules
 
