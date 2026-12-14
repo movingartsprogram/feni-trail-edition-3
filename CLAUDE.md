@@ -20,6 +20,8 @@ Served by GitHub Pages from `main`: https://movingartsprogram.github.io/feni-tra
 - Price carried over from Edition II (19 Nov, agreed with Ashok): ₹5,000 per person on sharing, ₹8,000 single room.
   Never state a number of people or rooms: "for a selected few", keep it curious. "That's all you pay": room, meals and barbecue,
   Elvis Lobo live, feni cocktails, every trail and the pool.
+- 14 Dec 2026: copied from Edition II. Times (12 noon in and out), prices and Elvis Lobo live confirmed
+  by Prashant as unchanged. Preview image `img/og-edition-3.jpg` (no number of people).
 - The rough part is stated plainly: a working farm, not five-star.
 - Form: name, "Just me, sharing" ₹5,000 / "Two of us, sharing" ₹10,000 / "Just me, single room" ₹8,000, interest ticks, "I read the rough part". Two buttons,
   "Yes, I am confirming" opens WhatsApp (919849690077) with the answers; "I want to book now" opens
@@ -31,5 +33,4 @@ Served by GitHub Pages from `main`: https://movingartsprogram.github.io/feni-tra
 
 ## Still open
 
-- Copied from Edition II (14 Dec 2026). Check-in/out times (12 noon), price and Elvis Lobo live carried over unchanged: confirm with Ashok.
-- Preview image `img/og-edition-3.jpg` is new (no number of people).
+- (add anything not yet decided here)
